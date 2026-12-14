@@ -4,3 +4,5 @@
 - git status
 - git add
 - git commit
+
+working on git assignment 01
