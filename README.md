@@ -5,4 +5,8 @@
 - git add
 - git commit
 
-working on git assignment 01
+ HEAD
+working on git assignment 02 to learn git.
+<!-- 
+working on git assignment 01 to learn git.
+-->
