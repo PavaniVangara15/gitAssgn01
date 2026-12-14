@@ -5,4 +5,4 @@
 - git add
 - git commit
 
-working on git assignment 01
+working on git assignment 02
